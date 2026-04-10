@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">WebView</string>
+    <string name="clipboard_label">URL copied</string>
+    <string name="link_copied">Link copied to clipboard</string>
+    <string name="share_chooser_title">Share link via</string>
+    <string name="no_link_to_share">No link to share</string>
+    <string name="url_hint">Enter URL (https://...)</string>
+    <string name="search_button_desc">Open URL</string>
+    <string name="share_button_desc">Share URL</string>
+</resources>
